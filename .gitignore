@@ -2,3 +2,5 @@ node_modules/
 netlify/functions/node_modules/
 .netlify/
 .DS_Store
+
+/public-site/

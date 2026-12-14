@@ -1,3 +1,10 @@
+## 2026-12-13 — CEO quiz privacy-safe SEO build
+
+- Purpose: preserve the already-live SEO metadata and quiz while preventing internal documents from being published, correcting sitemap/robots content types and preparing Google Search Console ownership verification. Changed index.html (existing local SEO baseline), robots.txt, sitemap.xml, _headers, netlify.toml, .gitignore; added Google verification file, scripts/build-public.sh, function package manifest/lock, SEO audit/baseline and pickup documents. Function source code is unchanged.
+- Pre-change Git commit: e6376175a109b98e1434d5878ced88166e483670. Previous production deploy: 6a7fd0ae09294f94f72c8f51 (no commit reference). Change commit: find with `git log --diff-filter=A --format=%H -- scripts/build-public.sh`. Recovery copies of the pre-existing modified index and untracked robots/sitemap are in the task checkpoint directory.
+- Rollback: review and revert the change commit, then redeploy only after checking the previous output; reverting the safe publish directory could expose internal documents again. Do not reset or clean the original checkout.
+- Protected draft 6b1f2cd31c57b7e41cca6200: page rendered, sitemap XML, internal document 404, two function GETs rejected, four named forms retained; local quiz reached contact gate. Mocked function tests passed without network sends or sheet writes. Actual provider delivery and live indexing remain unverified. Production deploy and final verification pending.
+
 # Changelog — CEO Sales 60-Second Quiz
 
 ## 2026-05-17 — Project Extracted to Standalone Repo (Session 1)

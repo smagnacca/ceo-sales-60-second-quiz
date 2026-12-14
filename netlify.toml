@@ -1,9 +1,14 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
-  cmd = ""
-  dir = "."
+  publish = "public-site"
+  command = "npm ci --prefix netlify/functions && sh scripts/build-public.sh"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
 
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Type = "text/html; charset=utf-8"
     X-Content-Type-Options = "nosniff"
