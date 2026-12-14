@@ -18,3 +18,7 @@
 ## 2026-12-13 — CEO quiz privacy-safe SEO build
 - The public build contains only the quiz, intended media, robots, sitemap, Google verification and headers; internal notes and function source are excluded. Existing forms and two function source files are retained.
 - Existing uncommitted SEO baseline from the original checkout was reproduced in an isolated worktree, with recovery files saved in the session checkpoint. Do not overwrite the original working tree. Protected draft passed the checks in SEO-AUDIT.md; actual email delivery, sheet writes and Google indexing remain unverified.
+
+## 2026-12-13 — CEO quiz production and Google Search Console
+- Production deploy `6b1f33533eada8d6f78b0555` is ready/current. The public quiz, verification file, robots and valid XML sitemap returned 200; the tested internal project documents returned 404. Both functions returned 405 to safe GET requests. Local mocked tests did not send mail or write data; actual delivery is unverified.
+- Google verified the URL-prefix property and successfully read the sitemap with one discovered URL. URL Inspection reports discovered but not indexed. The manual indexing request was rejected because of the daily quota. A live visual screenshot was blocked by browser approval usage limits.
